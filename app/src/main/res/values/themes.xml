@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Keep the app in a light theme so the main pages do not render as a black screen
+         when the device is in dark mode. -->
+    <style name="Base.Theme.LexiMind" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="colorSurface">@android:color/white</item>
+    </style>
+
+    <style name="Theme.LexiMind" parent="Base.Theme.LexiMind" />
+</resources>

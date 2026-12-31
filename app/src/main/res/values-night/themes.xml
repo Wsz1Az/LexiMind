@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Keep the night resource aligned with the light theme so the app stays readable
+         and does not fall back to a black window background. -->
+    <style name="Base.Theme.LexiMind" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="colorSurface">@android:color/white</item>
+    </style>
+</resources>
