@@ -59,7 +59,7 @@ class WordRepository(
 
     suspend fun analyzeWordWithAi(wordText: String): JSONObject? = withContext(Dispatchers.IO) {
         val key = com.portfolio.leximind.BuildConfig.AI_KEY
-        if (key.isBlank()) return null
+        if (key.isBlank()) return@withContext null
         val apiKey = "Bearer $key"
         val prompt = """
             Please analyze the English word "$wordText". 
